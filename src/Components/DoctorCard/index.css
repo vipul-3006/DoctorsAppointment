@@ -1,0 +1,52 @@
+.doctor-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    padding: 15px;
+    text-align: center;
+    transition: transform 0.2s;;
+}
+.doctor-card:hover {
+    transform: translateY(-5px);
+}
+.doctor-image{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+.doctor-name {
+    font-size: 1.2rem;
+    margin: 10px 0 5px;
+    color: #2c3e50;
+}
+.doctor-specialization {
+    color: #555555;
+    font-size: 0.95rem;
+    margin-bottom: 10px;
+}
+.availability {
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+.available {
+    color: green;
+}
+.not-available {
+    color: red;
+}
+.book-button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding:  8px 14px;
+    border-radius:  6px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    transition: background-color 0.3sease;
+}
+
+.book-button:hover {
+    background-color: #0056b3;
+}
